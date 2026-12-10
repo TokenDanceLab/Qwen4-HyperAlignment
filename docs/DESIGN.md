@@ -25,4 +25,4 @@ Technical record of the V0.2 attention-only LoRA architecture and SFT recipe. Fo
 
 ## 4. Not included in this repository
 
-The private training corpus and data-generation scripts, earlier V0.1 Axolotl/Unsloth recipes, SGLang converter/routing/parity tooling, and raw evaluation JSONs are not tracked in this code repository. The V0.2 adapter weights are distributed separately in the companion Hugging Face repository (`TokenDanceLab/Qwen4-HyperAlignment-v0.2`).
+The private training corpus and data-generation scripts, earlier V0.1 Axolotl/Unsloth recipes, SGLang converter/routing/parity tooling, and raw evaluation JSONs are not tracked in this code repository. The V0.2 adapter weights are distributed separately in the companion Hugging Face repository (`TokenDanceLab/Qwen4-HyperAlignment`).

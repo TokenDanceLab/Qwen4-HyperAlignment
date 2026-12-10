@@ -2,7 +2,7 @@
 
 [English](README.md) · 简体中文 · [Model Card](MODEL_CARD.md)
 
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Qwen4--HyperAlignment--v0.2-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/TokenDanceLab/Qwen4-HyperAlignment-v0.2)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Qwen4--HyperAlignment-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/TokenDanceLab/Qwen4-HyperAlignment)
 [![Base Model](https://img.shields.io/badge/Base-Qwen4--35B--A3B-4F46E5)](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 [![License](https://img.shields.io/badge/License-Apache--2.0-2563EB)](LICENSE)
 
@@ -24,7 +24,7 @@ from peft import PeftModel
 from transformers import AutoTokenizer, Qwen4MoeForConditionalGeneration
 
 base = "Qwen/Qwen4-35B-A3B"
-adapter = "TokenDanceLab/Qwen4-HyperAlignment-v0.2"  # 或本地适配器目录
+adapter = "TokenDanceLab/Qwen4-HyperAlignment"  # 或本地适配器目录
 
 tok = AutoTokenizer.from_pretrained(base, trust_remote_code=True)
 model = Qwen4MoeForConditionalGeneration.from_pretrained(

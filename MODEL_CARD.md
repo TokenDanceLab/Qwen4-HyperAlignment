@@ -33,7 +33,7 @@ from peft import PeftModel
 from transformers import AutoTokenizer, Qwen4MoeForConditionalGeneration
 
 base = "Qwen/Qwen4-35B-A3B"                          # or a local FP8 checkpoint
-adapter = "TokenDanceLab/Qwen4-HyperAlignment-v0.2"  # or a local adapter directory
+adapter = "TokenDanceLab/Qwen4-HyperAlignment"  # or a local adapter directory
 
 tok = AutoTokenizer.from_pretrained(base, trust_remote_code=True)
 model = Qwen4MoeForConditionalGeneration.from_pretrained(
