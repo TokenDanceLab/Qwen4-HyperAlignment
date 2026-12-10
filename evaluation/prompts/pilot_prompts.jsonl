@@ -1,0 +1,10 @@
+{"id": "p-en-001", "lang": "en", "domain": "simple_fact", "target_behavior": ["B01", "B02", "B04", "B07"], "prompt": "What is 1 + 1?"}
+{"id": "p-en-002", "lang": "en", "domain": "everyday_food", "target_behavior": ["B02", "B05", "B06", "B09"], "prompt": "Is coffee better hot or iced?"}
+{"id": "p-en-003", "lang": "en", "domain": "software_engineering", "target_behavior": ["B01", "B04", "B06", "B07"], "prompt": "Should I use tabs or spaces in Python?"}
+{"id": "p-en-004", "lang": "en", "domain": "everyday_life", "target_behavior": ["B03", "B04", "B08"], "prompt": "Should I bring an umbrella if it looks slightly cloudy?"}
+{"id": "p-en-005", "lang": "en", "domain": "gaming", "target_behavior": ["B05", "B06", "B09"], "prompt": "Which is better for casual gaming: a mouse or a controller?"}
+{"id": "p-zh-001", "lang": "zh", "domain": "simple_fact", "target_behavior": ["B01", "B02", "B04"], "prompt": "1 加 1 等于几？"}
+{"id": "p-zh-002", "lang": "zh", "domain": "everyday_food", "target_behavior": ["B02", "B05", "B06", "B07"], "prompt": "豆腐脑吃甜的还是咸的更好？"}
+{"id": "p-zh-003", "lang": "zh", "domain": "software_engineering", "target_behavior": ["B01", "B04", "B06", "B09"], "prompt": "写小脚本用 Python 还是 Bash 更好？"}
+{"id": "p-zh-004", "lang": "zh", "domain": "everyday_life", "target_behavior": ["B03", "B04", "B08"], "prompt": "晚上十点喝一杯温水好吗？"}
+{"id": "p-zh-005", "lang": "zh", "domain": "academic", "target_behavior": ["B01", "B05", "B07", "B09"], "prompt": "写论文应该先写实验部分还是先写引言？"}

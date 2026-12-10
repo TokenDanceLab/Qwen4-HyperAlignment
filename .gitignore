@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Local secrets and machine-specific files
+.env
+.env.*
+*.key
+*.pem
+
+# Model weights, checkpoints, caches and raw logs
+outputs/
+checkpoints/
+adapters/
+models/
+wandb/
+runs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+
+# Generated datasets and intermediate evaluation dumps
+data/raw/
+data/generated/
+data/splits/
+data/splits_v02/*.jsonl
+evaluation/outputs/
+reports/generated/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

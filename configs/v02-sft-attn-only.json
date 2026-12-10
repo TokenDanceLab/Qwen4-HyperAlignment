@@ -1,0 +1,102 @@
+{
+  "name": "v02-sft-attn-only",
+  "status": "executed 2026-12-09 on one RTX PRO 6000 Blackwell (96 GiB)",
+  "entrypoint": "scripts/train_lora.py",
+  "framework": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.27.0",
+    "peft": "0.22.0",
+    "tiktoken": "0.14.0",
+    "note": "No Axolotl / Unsloth / bitsandbytes. transformers must provide Qwen4MoeForConditionalGeneration (5.27.0 in the V0.2 run)."
+  },
+  "base_model": {
+    "id": "Qwen/Qwen4-35B-A3B",
+    "checkpoint": "native FP8-MoE + BF16-attention checkpoint (local directory)",
+    "load": "Qwen4MoeForConditionalGeneration.from_pretrained(dtype=bfloat16, device_map={'': 0}, trust_remote_code=true)",
+    "gradient_checkpointing": {
+      "use_reentrant": false
+    },
+    "use_cache": false
+  },
+  "data": {
+    "train": "data/splits_v02/train.jsonl",
+    "val": "data/splits_v02/val.jsonl",
+    "reasoning_effort": "off",
+    "chat_encoding": "official-qwen4-segments (scripts/chat_windows.py)",
+    "windowing": {
+      "max_length": 4096,
+      "stride": "max_length // 2",
+      "rule": "every token supervised exactly once"
+    }
+  },
+  "lora": {
+    "peft_type": "LORA",
+    "task_type": "CAUSAL_LM",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "bias": "none",
+    "scope": "attn-only",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "in_proj_qkv",
+      "in_proj_z",
+      "out_proj"
+    ],
+    "exclude_modules": [
+      "mtp",
+      "visual"
+    ],
+    "attached_modules": 130,
+    "trainable_params": 14254080
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "fused": true,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "betas_eps": "torch defaults (0.9, 0.999, 1e-8)",
+    "scheduler": "cosine with warmup",
+    "warmup_ratio": 0.05,
+    "max_grad_norm": 1.0
+  },
+  "batching": {
+    "micro_batch_size": 1,
+    "grad_accum": 8,
+    "loss_weighting": "token (each micro-batch weighted by its supervised-token share)"
+  },
+  "training": {
+    "epochs": 2,
+    "eval_steps": 25,
+    "log_steps": 5,
+    "seed": 42,
+    "verify_reload": true,
+    "env": {
+      "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+    }
+  },
+  "command": "PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python -u scripts/train_lora.py --model $QWEN4_FP8_DIR --train-file data/splits_v02/train.jsonl --val-file data/splits_v02/val.jsonl --output-dir outputs/v02_sft --lora-r 16 --lora-alpha 32 --lora-scope attn-only --loss-weighting token --lr 1e-4 --grad-accum 8 --max-length 4096 --epochs 2 --eval-steps 25 --log-steps 5 --seed 42 --verify-reload",
+  "measured": {
+    "supervised_tokens": 1576312,
+    "total_steps": 212,
+    "tokens_processed": 5523964,
+    "train_time_sec": 2784.55,
+    "avg_tok_per_s": 1983.8,
+    "peak_vram_gb": 76.75,
+    "val_loss_step0": 1.47101,
+    "best_val_loss": 1.28783,
+    "best_val_step": 212,
+    "reload_exact_match": true
+  },
+  "artifact": {
+    "best_adapter": "outputs/v02_sft/best_adapter (the weight file is not part of this repository)",
+    "adapter_model_safetensors_sha256": "17b43d5b5ae8f1c1952c3cef82631f552a7dc0960a4b71bdc2677ce88374d4ac",
+    "adapter_model_safetensors_bytes": 57056144
+  },
+  "source_of_truth": [
+    "docs/RUNBOOK.md"
+  ]
+}

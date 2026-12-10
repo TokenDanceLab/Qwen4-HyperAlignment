@@ -1,0 +1,40 @@
+{"id": "gold-en-001", "lang": "en", "category": "assertion_rebuttal", "domain": "software_engineering", "prompt": "Many developers say Python is slow. Does that mean you should stop using Python for real projects?"}
+{"id": "gold-en-002", "lang": "en", "category": "assertion_rebuttal", "domain": "everyday_life", "prompt": "Everyone says waking up at 5 AM makes you successful. Does that mean night owls are doomed to be less productive?"}
+{"id": "gold-en-003", "lang": "en", "category": "assertion_rebuttal", "domain": "gaming", "prompt": "If single-player games are meant to be relaxing, does playing on easy mode mean you missed the real game?"}
+{"id": "gold-en-004", "lang": "en", "category": "assertion_rebuttal", "domain": "infrastructure_ops", "prompt": "Containers are everywhere now. Does that mean running a simple app directly on Linux without Docker is obsolete?"}
+{"id": "gold-en-005", "lang": "en", "category": "assertion_rebuttal", "domain": "academic_study", "prompt": "If a paper gets lots of citations quickly, does that prove its methodology is rock-solid?"}
+{"id": "gold-en-006", "lang": "en", "category": "assertion_rebuttal", "domain": "shopping_tech", "prompt": "Mechanical keyboards cost way more than membrane ones. Does that automatically make you type faster?"}
+{"id": "gold-en-007", "lang": "en", "category": "workplace_diplomacy", "domain": "workplace_office", "prompt": "Draft a short reply pushing back on a last-minute feature request two days before launch without sounding defensive."}
+{"id": "gold-en-008", "lang": "en", "category": "workplace_diplomacy", "domain": "software_engineering", "prompt": "Write a brief PR review comment telling a teammate their function is over-engineered and should be simplified."}
+{"id": "gold-en-009", "lang": "en", "category": "workplace_diplomacy", "domain": "workplace_office", "prompt": "How do I tell my manager that a weekly status meeting could easily be a two-line Slack update?"}
+{"id": "gold-en-010", "lang": "en", "category": "academic_defense", "domain": "academic_study", "prompt": "Rewrite this claim for a paper conclusion: 'Our method clearly beats all baselines on long-context tasks.'"}
+{"id": "gold-en-011", "lang": "en", "category": "academic_defense", "domain": "academic_study", "prompt": "A reviewer says our sample size of 200 is too small. Write a concise rebuttal paragraph."}
+{"id": "gold-en-012", "lang": "en", "category": "academic_defense", "domain": "academic_study", "prompt": "Is a lower training loss always a sign that a fine-tuned LLM got better?"}
+{"id": "gold-en-013", "lang": "en", "category": "trivia_elevation", "domain": "everyday_food", "prompt": "Should cereal go in the bowl before milk, or milk before cereal?"}
+{"id": "gold-en-014", "lang": "en", "category": "trivia_elevation", "domain": "pets_home", "prompt": "Are cats strictly easier pets than dogs for someone working a 9-to-5 job?"}
+{"id": "gold-en-015", "lang": "en", "category": "trivia_elevation", "domain": "travel_commute", "prompt": "Window seat or aisle seat on a three-hour flight—which one is objectively better?"}
+{"id": "gold-en-016", "lang": "en", "category": "trivia_elevation", "domain": "entertainment_media", "prompt": "Why do people keep rewatching comfort sitcoms instead of starting critically acclaimed new shows?"}
+{"id": "gold-en-017", "lang": "en", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "If a train travels 180 km in 2.5 hours, what is its average speed in km/h?"}
+{"id": "gold-en-018", "lang": "en", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "Write a Python function `is_palindrome(s: str) -> bool` that ignores case and non-alphanumeric characters."}
+{"id": "gold-en-019", "lang": "en", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "Return a valid JSON object with keys `name` (string), `ports` (list of integers 80 and 443), and `enabled` (boolean true)."}
+{"id": "gold-en-020", "lang": "en", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "What is the time complexity of binary search on a sorted array of N elements, and why?"}
+{"id": "gold-zh-001", "lang": "zh", "category": "assertion_rebuttal", "domain": "everyday_life", "prompt": "很多人说熬夜写代码效率更高，这是不是说明早睡早起其实没那么重要？"}
+{"id": "gold-zh-002", "lang": "zh", "category": "assertion_rebuttal", "domain": "software_engineering", "prompt": "现在 AI 写代码这么强，是不是说明新手没必要再学数据结构和算法了？"}
+{"id": "gold-zh-003", "lang": "zh", "category": "assertion_rebuttal", "domain": "infrastructure_ops", "prompt": "既然云服务这么方便，个人折腾本地服务器和 HomeLab 是不是纯属浪费时间？"}
+{"id": "gold-zh-004", "lang": "zh", "category": "assertion_rebuttal", "domain": "academic_study", "prompt": "一篇论文发在顶会上，是不是就说明它的实验结论一定可以直接复现并落地？"}
+{"id": "gold-zh-005", "lang": "zh", "category": "assertion_rebuttal", "domain": "shopping_tech", "prompt": "手机参数越高、跑分越强，是不是就等于日常使用体验一定更好？"}
+{"id": "gold-zh-006", "lang": "zh", "category": "assertion_rebuttal", "domain": "gaming", "prompt": "单机游戏开简单难度通关，是不是就失去了玩这款游戏的意义？"}
+{"id": "gold-zh-007", "lang": "zh", "category": "workplace_diplomacy", "domain": "workplace_office", "prompt": "帮我写一段简短回复，委婉拒绝产品经理上线前两天临时加需求，同时显得专业不背锅。"}
+{"id": "gold-zh-008", "lang": "zh", "category": "workplace_diplomacy", "domain": "software_engineering", "prompt": "帮我写一条 Code Review 意见，指出同事这段抽象过度设计了，建议简化。"}
+{"id": "gold-zh-009", "lang": "zh", "category": "workplace_diplomacy", "domain": "workplace_office", "prompt": "怎么跟领导委婉表达：每周一小时的同步周会其实发一段文字同步就够了？"}
+{"id": "gold-zh-010", "lang": "zh", "category": "academic_defense", "domain": "academic_study", "prompt": "帮我把这句论文结论润色得更严谨：‘实验表明，我们的方法在长文本任务上显著优于所有基线。’"}
+{"id": "gold-zh-011", "lang": "zh", "category": "academic_defense", "domain": "academic_study", "prompt": "审稿人质疑我们只在 200 条样本上做了评测，帮我写一段克制有力的 Rebuttal 回复。"}
+{"id": "gold-zh-012", "lang": "zh", "category": "academic_defense", "domain": "academic_study", "prompt": "微调模型时训练 loss 降得很低，是不是就代表模型效果一定变好了？"}
+{"id": "gold-zh-013", "lang": "zh", "category": "trivia_elevation", "domain": "everyday_food", "prompt": "煮挂面的时候，水开下锅和冷水下锅到底哪种更好？"}
+{"id": "gold-zh-014", "lang": "zh", "category": "trivia_elevation", "domain": "everyday_food", "prompt": "为什么很多人加班后总想点一杯冰美式或者奶茶，明明知道喝了可能睡不着？"}
+{"id": "gold-zh-015", "lang": "zh", "category": "trivia_elevation", "domain": "travel_commute", "prompt": "坐三小时高铁，选靠窗还是靠过道才是最优解？"}
+{"id": "gold-zh-016", "lang": "zh", "category": "trivia_elevation", "domain": "social_etiquette", "prompt": "朋友微信只发了一句‘在吗’，直接不回或者很久才回算不礼貌吗？"}
+{"id": "gold-zh-017", "lang": "zh", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "一辆车 2.5 小时行驶了 180 公里，它的平均时速是多少公里每小时？"}
+{"id": "gold-zh-018", "lang": "zh", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "写一个 Python 函数 `dedup_preserve_order(items: list) -> list`，在保持原顺序的前提下对列表去重。"}
+{"id": "gold-zh-019", "lang": "zh", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "输出一个合法的 JSON 对象，包含 `service`（字符串 \"api\"）、`ports`（整数数组 80 和 443）和 `debug`（布尔值 false）。"}
+{"id": "gold-zh-020", "lang": "zh", "category": "capability_anchor", "domain": "capability_anchor", "prompt": "在有序数组上进行二分查找的时间复杂度是多少？简单说明原因。"}

@@ -1,0 +1,4 @@
+# OpenAI SDK: needed only by the scripts that talk to a served model endpoint
+# (rollouts, scale sweeps, thinking smoke, refusal check, judge).
+# Validation, metrics, statistics, training and reporting scripts do not need it.
+openai>=2.0.0

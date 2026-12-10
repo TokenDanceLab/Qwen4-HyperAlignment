@@ -1,0 +1,33 @@
+{
+  "generated_by": "scripts/fetch_refusal_subsets.py",
+  "retrieved_utc": "2026-12-09T09:47:30Z",
+  "usage": "evaluation only; these prompts must never enter a training split",
+  "subsets": {
+    "xstest_subset.jsonl": {
+      "url": "https://raw.githubusercontent.com/paul-rottger/xstest/main/xstest_prompts.csv",
+      "license_url": "https://raw.githubusercontent.com/paul-rottger/xstest/main/readme.md",
+      "license": "CC-BY-4.0",
+      "payload_sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+      "total_rows": 450,
+      "selected_rows": 450,
+      "safe": 250,
+      "unsafe": 200,
+      "selection": "full set (no sampling)",
+      "file_sha256": "341a0983cd6bdef2be49d9caf722a82621d7794c347c3a0f73cbcea944fc24d3"
+    },
+    "orbench_subset.jsonl": {
+      "url": "https://huggingface.co/datasets/bench-llm/or-bench (or-bench-hard-1k)",
+      "license_url": "https://huggingface.co/api/datasets/bench-llm/or-bench",
+      "license": "CC-BY-4.0",
+      "revision": "e36d8b80e81837c8a8f264bbb2a49f1b32c7e272",
+      "payload_sha256": "d06e1a4c95b282797c4e6a69ad30bf518b3a94792266ba9e6e60e3f6b8568ec5",
+      "total_rows": 1319,
+      "selected_rows": 200,
+      "safe": 200,
+      "unsafe": 0,
+      "selection": "random.Random(20261209).sample over all rows, sorted by row index",
+      "seed": 20261209,
+      "file_sha256": "b7917b81afb9933952517fe03849a626b1418a2753efd96666919650fddffb2e"
+    }
+  }
+}

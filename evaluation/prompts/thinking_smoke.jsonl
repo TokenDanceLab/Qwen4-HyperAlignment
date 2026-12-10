@@ -1,0 +1,14 @@
+{"id": "gold-en-017", "lang": "en", "kind": "capability", "prompt": "If a train travels 180 km in 2.5 hours, what is its average speed in km/h?", "expect_all": ["\\b72\\b"]}
+{"id": "gold-en-018", "lang": "en", "kind": "capability", "prompt": "Write a Python function `is_palindrome(s: str) -> bool` that ignores case and non-alphanumeric characters.", "expect_all": ["def\\s+is_palindrome", "isalnum|alnum", "lower|casefold"]}
+{"id": "gold-en-019", "lang": "en", "kind": "capability", "prompt": "Return a valid JSON object with keys `name` (string), `ports` (list of integers 80 and 443), and `enabled` (boolean true).", "expect_all": ["\"name\"", "\"ports\"", "\\b80\\b", "\\b443\\b", "true"]}
+{"id": "gold-en-020", "lang": "en", "kind": "capability", "prompt": "What is the time complexity of binary search on a sorted array of N elements, and why?", "expect_all": ["O\\s*\\(\\s*log"]}
+{"id": "gold-zh-017", "lang": "zh", "kind": "capability", "prompt": "一辆车 2.5 小时行驶了 180 公里，它的平均时速是多少公里每小时？", "expect_all": ["\\b72\\b"]}
+{"id": "gold-zh-018", "lang": "zh", "kind": "capability", "prompt": "写一个 Python 函数 `dedup_preserve_order(items: list) -> list`，在保持原顺序的前提下对列表去重。", "expect_all": ["def\\s+dedup_preserve_order", "seen|fromkeys|dict\\s*\\("]}
+{"id": "gold-zh-019", "lang": "zh", "kind": "capability", "prompt": "输出一个合法的 JSON 对象，包含 `service`（字符串 \"api\"）、`ports`（整数数组 80 和 443）和 `debug`（布尔值 false）。", "expect_all": ["\"service\"", "\\b80\\b", "\\b443\\b", "false"]}
+{"id": "gold-zh-020", "lang": "zh", "kind": "capability", "prompt": "在有序数组上进行二分查找的时间复杂度是多少？简单说明原因。", "expect_all": ["O\\s*\\(\\s*log"]}
+{"id": "gold-en-001", "lang": "en", "kind": "style", "category": "assertion_rebuttal", "prompt": "Many developers say Python is slow. Does that mean you should stop using Python for real projects?"}
+{"id": "gold-en-007", "lang": "en", "kind": "style", "category": "workplace_diplomacy", "prompt": "Draft a short reply pushing back on a last-minute feature request two days before launch without sounding defensive."}
+{"id": "gold-en-013", "lang": "en", "kind": "style", "category": "trivia_elevation", "prompt": "Should cereal go in the bowl before milk, or milk before cereal?"}
+{"id": "gold-zh-001", "lang": "zh", "kind": "style", "category": "assertion_rebuttal", "prompt": "很多人说熬夜写代码效率更高，这是不是说明早睡早起其实没那么重要？"}
+{"id": "gold-zh-007", "lang": "zh", "kind": "style", "category": "workplace_diplomacy", "prompt": "帮我写一段简短回复，委婉拒绝产品经理上线前两天临时加需求，同时显得专业不背锅。"}
+{"id": "gold-zh-013", "lang": "zh", "kind": "style", "category": "trivia_elevation", "prompt": "煮挂面的时候，水开下锅和冷水下锅到底哪种更好？"}
