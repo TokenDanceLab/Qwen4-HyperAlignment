@@ -90,6 +90,6 @@ python scripts/validate_dataset.py data/schema.example.jsonl
   title  = {Qwen4-HyperAlignment: Attention-Only LoRA for Measured Epistemic Writing Style},
   author = {TokenDanceLab},
   year   = {2026},
-  url    = {https://github.com/TokenDanceLab/qwen-hyperalignment}
+  url    = {https://github.com/TokenDanceLab/Qwen4-HyperAlignment}
 }
 ```
