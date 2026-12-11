@@ -259,6 +259,7 @@ First assistant turns from the held-out test split under identical settings. Mor
 
 Code, documentation, and adapter configuration are under [Apache-2.0](LICENSE); when using the adapter with `Qwen/Qwen4-35B-A3B`, also follow the base model's license. Third-party evaluation subsets (XSTest, OR-Bench-Hard) are under CC BY 4.0.
 
+- [Hugging Face](https://huggingface.co/TokenDanceLab/Qwen4-HyperAlignment) · [ModelScope](https://www.modelscope.cn/models/TokenDanceLab/Qwen4-HyperAlignment) — published V0.2 PEFT adapter weights
 - [docs/DESIGN.md](docs/DESIGN.md) — adapter architecture and training recipe
 - [docs/EVALUATION.md](docs/EVALUATION.md) — benchmark protocol, metrics, and rubric calibration
 - [docs/RUNBOOK.md](docs/RUNBOOK.md) — CLI commands for local checks, endpoint evaluation, and training

@@ -3,6 +3,7 @@
 English · [简体中文](README.zh-CN.md) · [Model Card](MODEL_CARD.md)
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Qwen4--HyperAlignment-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/TokenDanceLab/Qwen4-HyperAlignment)
+[![ModelScope](https://img.shields.io/badge/ModelScope-Qwen4--HyperAlignment-624AFF)](https://www.modelscope.cn/models/TokenDanceLab/Qwen4-HyperAlignment)
 [![Base Model](https://img.shields.io/badge/Base-Qwen4--35B--A3B-4F46E5)](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 [![License](https://img.shields.io/badge/License-Apache--2.0-2563EB)](LICENSE)
 
@@ -47,6 +48,8 @@ print(tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True
 ```
 
 Recommended scale is **1.0 (`lora_alpha=32`)**; higher scales (`1.5`, `2.0`) are experimental. Requires `tiktoken` for the Qwen4 tokenizer—pass `tokenize=True` directly to `apply_chat_template` rather than re-tokenizing a rendered string, per the [Qwen4 tokenizer guide](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/README-tokenizer.md).
+
+**ModelScope mirror (mainland China):** download the weights locally via `modelscope download --model TokenDanceLab/Qwen4-HyperAlignment --local_dir ./qwen4-hyperalignment` (see [ModelScope](https://www.modelscope.cn/models/TokenDanceLab/Qwen4-HyperAlignment)) and pass `./qwen4-hyperalignment` as `adapter`.
 
 ### Run the evaluation & training harness
 

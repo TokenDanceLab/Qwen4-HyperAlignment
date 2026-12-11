@@ -3,6 +3,7 @@
 [English](README.md) · 简体中文 · [Model Card](MODEL_CARD.md)
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Qwen4--HyperAlignment-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/TokenDanceLab/Qwen4-HyperAlignment)
+[![ModelScope](https://img.shields.io/badge/ModelScope-Qwen4--HyperAlignment-624AFF)](https://www.modelscope.cn/models/TokenDanceLab/Qwen4-HyperAlignment)
 [![Base Model](https://img.shields.io/badge/Base-Qwen4--35B--A3B-4F46E5)](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 [![License](https://img.shields.io/badge/License-Apache--2.0-2563EB)](LICENSE)
 
@@ -48,6 +49,13 @@ print(tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True
 ```
 
 需要安装 `tiktoken`。按 [Qwen4 tokenizer 官方说明](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/README-tokenizer.md)，请直接通过 `apply_chat_template(..., tokenize=True)` 生成 token ID，不要先渲染成字符串再二次分词，以免改变控制 token。SGLang 路由与更多细节见 [MODEL_CARD.md](MODEL_CARD.md)。
+
+**国内镜像下载（ModelScope）：** 可直接通过魔搭拉取权重到本地目录，再把路径传给上面的 `adapter`：
+
+```bash
+pip install -U modelscope
+modelscope download --model TokenDanceLab/Qwen4-HyperAlignment --local_dir ./qwen4-hyperalignment
+```
 
 ### 用你自己的模型端点跑评测 / 训练
 
